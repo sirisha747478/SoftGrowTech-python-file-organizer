@@ -1,0 +1,5 @@
+{
+  "name": "Python File Organizer",
+  "description": "A utility to generate and simulate a Python script that automatically organizes files into folders based on their extensions.",
+  "requestFramePermissions": []
+}
